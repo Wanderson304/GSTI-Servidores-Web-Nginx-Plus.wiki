@@ -1,1 +1,0 @@
-[Doc NGINX One](https://docs.nginx.com/nginx-one/)
